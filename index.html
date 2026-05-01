@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Christelle Fabie Joseph — Author Website</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+
+      <button class="nav-logo" onclick="scrollToSection('home')">
+        Christelle Fabie Joseph
+      </button>
+
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><button onclick="scrollToSection('home')">Home</button></li>
+          <li><button onclick="scrollToSection('books')">Books</button></li>
+          <li><button onclick="scrollToSection('coming-soon')">Coming Soon</button></li>
+          <li><button onclick="scrollToSection('about')">About</button></li>
+          <li><button onclick="scrollToSection('comments')">Comments</button></li>
+          <li><button onclick="scrollToSection('contact')">Contact</button></li>
+        </ul>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="Change theme">
+          <i class="fa-solid fa-sun" id="themeIcon"></i>
+        </button>
+      </div>
+
+      <div class="nav-mobile-controls">
+        <button class="theme-toggle" id="themeToggleMobile" aria-label="Change theme">
+          <i class="fa-solid fa-sun" id="themeIconMobile"></i>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+          <i class="fa-solid fa-bars" id="menuIcon"></i>
+        </button>
+      </div>
+
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><button onclick="scrollToSection('home')">Home</button></li>
+        <li><button onclick="scrollToSection('books')">Books</button></li>
+        <li><button onclick="scrollToSection('coming-soon')">Coming Soon</button></li>
+        <li><button onclick="scrollToSection('about')">About</button></li>
+        <li><button onclick="scrollToSection('comments')">Comments</button></li>
+        <li><button onclick="scrollToSection('contact')">Contact</button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ==================== HERO ==================== -->
+    <section id="home" class="hero">
+      <div class="hero-bg"></div>
+
+      <div class="container hero-content">
+        <p class="eyebrow">Author • Storyteller • Voice of Faith and Hope</p>
+
+        <h1 class="hero-title">
+          Books that touch the heart<br />
+          <span class="hero-accent">&amp;</span> awaken the soul.
+        </h1>
+
+        <p class="hero-subtitle">
+          Welcome to the literary world of Christelle Fabie Joseph — a place where stories,
+          spiritual reflections, love, identity, and healing meet to inspire readers and
+          remind them that they are more than what life has tried to make them believe.
+        </p>
+
+        <div class="hero-buttons">
+          <button class="btn btn-primary" onclick="scrollToSection('books')">
+            Discover the Books
+          </button>
+
+          <a
+            href="https://wa.me/50937956024?text=Hello%20Christelle%2C%20I%20would%20like%20to%20order%20one%20of%20your%20English%20books.%20Could%20you%20please%20send%20me%20the%20details%3F"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline-gold"
+          >
+            Order on WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BOOKS ==================== -->
+    <section id="books" class="section section-card">
+      <div class="container">
+
+        <div class="section-header">
+          <h2>Published Books</h2>
+          <p class="section-subtitle">
+            Explore the English editions of Christelle Fabie Joseph’s books.
+          </p>
+          <div class="section-divider divider-gold"></div>
+        </div>
+
+        <div class="books-grid">
+
+          <!-- Book 1 -->
+          <div class="book-card">
+            <div class="book-cover-wrap">
+              <img
+                src="images/courtyard-cover.jpeg"
+                alt="Cover of The Courtyard and Its Secrets"
+                class="book-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="book-cover-fallback">
+                <span>The Courtyard and Its Secrets</span>
+              </div>
+            </div>
+
+            <div class="book-info">
+              <p class="book-category">Haitian Novel • Mystery • Love</p>
+
+              <h3 class="book-title">
+                The Courtyard and Its Secrets
+              </h3>
+
+              <p class="book-subtitle">
+                Volume 1: Bring Me Back to Life
+              </p>
+
+              <p class="book-desc">
+                A mysterious and emotional Haitian story filled with memory, silence,
+                love, family secrets, and destiny.
+              </p>
+            </div>
+
+            <div class="book-buttons">
+              <a
+                href="https://wa.me/50937956024?text=Hello%20Christelle%2C%20I%20would%20like%20to%20order%20The%20Courtyard%20and%20Its%20Secrets."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-full"
+              >
+                Order on WhatsApp
+              </a>
+
+              <a
+                href="https://a.co/d/0dgNz7Bv"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-full"
+              >
+                View on Amazon
+              </a>
+            </div>
+          </div>
+
+          <!-- Book 2 -->
+          <div class="book-card">
+            <div class="book-cover-wrap">
+              <img
+                src="images/you-are-more-cover.jpeg"
+                alt="Cover of You Are More"
+                class="book-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="book-cover-fallback">
+                <span>You Are More</span>
+              </div>
+            </div>
+
+            <div class="book-info">
+              <p class="book-category">Spirituality • Identity • Transformation</p>
+
+              <h3 class="book-title">You Are More</h3>
+
+              <p class="book-desc">
+                A spiritual and inspiring book that reminds readers of their worth,
+                their identity, and the strength hidden inside them.
+              </p>
+            </div>
+
+            <div class="book-buttons">
+              <a
+                href="https://wa.me/50937956024?text=Hello%20Christelle%2C%20I%20would%20like%20to%20order%20You%20Are%20More."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-full"
+              >
+                Order on WhatsApp
+              </a>
+
+              <a
+                href="https://a.co/d/0iUbJ0db"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-full"
+              >
+                View on Amazon
+              </a>
+            </div>
+          </div>
+
+          <!-- Book 3 -->
+          <div class="book-card">
+            <div class="book-cover-wrap">
+              <img
+                src="images/dear-god-boo-cover.jpeg"
+                alt="Cover of Dear God, I Want a Boo"
+                class="book-cover"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+              />
+              <div class="book-cover-fallback">
+                <span>Dear God, I Want a Boo</span>
+              </div>
+            </div>
+
+            <div class="book-info">
+              <p class="book-category">Faith • Love • Identity • Relationships</p>
+
+              <h3 class="book-title">Dear God, I Want a Boo</h3>
+
+              <p class="book-desc">
+                A sincere reflection on love, loneliness, faith, the desire to be chosen,
+                and the deep emotional questions hidden in the human heart.
+              </p>
+            </div>
+
+            <div class="book-buttons">
+              <a
+                href="https://wa.me/50937956024?text=Hello%20Christelle%2C%20I%20would%20like%20to%20order%20Dear%20God%2C%20I%20Want%20a%20Boo."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-full"
+              >
+                Order on WhatsApp
+              </a>
+
+              <a
+                href="https://a.co/d/0ckMdo1v"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-full"
+              >
+                View on Amazon
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== COMING SOON ==================== -->
+    <section id="coming-soon" class="section section-bg">
+      <div class="container">
+
+        <div class="section-header">
+          <h2>Coming Soon</h2>
+          <p class="section-subtitle">
+            Future English releases and new literary projects will appear here.
+          </p>
+          <div class="section-divider divider-burgundy"></div>
+        </div>
+
+        <div class="books-grid">
+
+          <div class="coming-card">
+            <div class="coming-cover">
+              <i class="fa-solid fa-book-open coming-icon"></i>
+            </div>
+            <div class="coming-info">
+              <h3>New Book Coming Soon</h3>
+              <p>A new project will be announced soon.</p>
+            </div>
+            <div class="coming-footer">
+              <button class="btn btn-secondary btn-full" disabled>Coming Soon</button>
+            </div>
+          </div>
+
+          <div class="coming-card">
+            <div class="coming-cover">
+              <i class="fa-solid fa-book-open coming-icon"></i>
+            </div>
+            <div class="coming-info">
+              <h3>New Book Coming Soon</h3>
+              <p>A new project will be announced soon.</p>
+            </div>
+            <div class="coming-footer">
+              <button class="btn btn-secondary btn-full" disabled>Coming Soon</button>
+            </div>
+          </div>
+
+          <div class="coming-card">
+            <div class="coming-cover">
+              <i class="fa-solid fa-book-open coming-icon"></i>
+            </div>
+            <div class="coming-info">
+              <h3>New Book Coming Soon</h3>
+              <p>A new project will be announced soon.</p>
+            </div>
+            <div class="coming-footer">
+              <button class="btn btn-secondary btn-full" disabled>Coming Soon</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section id="about" class="section section-card about-section">
+      <div class="about-bg-accent"></div>
+
+      <div class="container about-inner">
+
+        <div class="about-avatar-wrap">
+          <div class="about-avatar-ring">
+            <div class="about-avatar">
+              <img
+                src="images/christelle-photo.jpeg"
+                alt="Photo of Christelle Fabie Joseph"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <h2>About the Author</h2>
+
+          <p>
+            Christelle Fabie Joseph is a Haitian author whose words carry soul,
+            sensitivity, and spiritual depth. Through her writing, she explores
+            faith, love, identity, healing, human vulnerability, and the beauty
+            of the Haitian imagination.
+          </p>
+
+          <p>
+            Her books invite readers to return to themselves, to rise again,
+            and to believe that their story still has meaning. Her literary world
+            is a refuge for those searching for truth, comfort, transformation,
+            and a voice that understands the hidden battles of the heart.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== QUOTES ==================== -->
+    <section class="section quotes-section">
+      <div class="container">
+
+        <h2 class="quotes-title">Quotes from My Books</h2>
+
+        <div class="quotes-grid">
+
+          <blockquote class="quote-card">
+            <i class="fa-solid fa-quote-left quote-icon"></i>
+            <p>
+              “We learn many things in school, but rarely how to live.
+              We are rarely taught how to understand our hearts, our desires,
+              our need for love, identity, or justice.”
+            </p>
+            <cite>— You Are More</cite>
+          </blockquote>
+
+          <blockquote class="quote-card">
+            <i class="fa-solid fa-quote-left quote-icon"></i>
+            <p>
+              “She stood there, every ray of sunlight brushing her hair,
+              the wind playing with a few rebellious strands. Her eyes searched
+              for him, still and yet full of waiting.”
+            </p>
+            <cite>— The Courtyard and Its Secrets</cite>
+          </blockquote>
+
+          <blockquote class="quote-card">
+            <i class="fa-solid fa-quote-left quote-icon"></i>
+            <p>
+              “Sometimes, we discover that the other person was not only asking
+              for love, but trying to repair an entire life through our heart.”
+            </p>
+            <cite>— Dear God, I Want a Boo</cite>
+          </blockquote>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== COMMENTS ==================== -->
+    <section id="comments" class="section section-bg">
+      <div class="container container-narrow">
+
+        <div class="section-header">
+          <h2>Reader Reflections</h2>
+          <p class="section-subtitle">
+            Share how one of these books touched you.
+          </p>
+          <div class="section-divider divider-gold"></div>
+        </div>
+
+        <div class="comment-form-card">
+
+          <div class="form-header">
+            <h3>Leave a Message</h3>
+            <p>
+              Your message will open in WhatsApp and be sent directly to Christelle.
+            </p>
+          </div>
+
+          <form id="commentForm" novalidate>
+
+            <div class="form-row">
+
+              <div class="form-group">
+                <label for="commenterName">Your name</label>
+                <input
+                  type="text"
+                  id="commenterName"
+                  placeholder="Your name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="bookSelect">Book</label>
+                <select id="bookSelect">
+                  <option value="">Select a book</option>
+                  <option value="The Courtyard and Its Secrets — Volume 1: Bring Me Back to Life">
+                    The Courtyard and Its Secrets — Volume 1: Bring Me Back to Life
+                  </option>
+                  <option value="You Are More">You Are More</option>
+                  <option value="Dear God, I Want a Boo">Dear God, I Want a Boo</option>
+                  <option value="General message">General message</option>
+                </select>
+              </div>
+
+            </div>
+
+            <div class="form-group">
+              <label for="commentText">Your comment</label>
+              <textarea
+                id="commentText"
+                placeholder="This book touched me because..."
+                rows="4"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+              Send Comment on WhatsApp
+            </button>
+
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== SOCIALS ==================== -->
+    <section class="section section-card social-section">
+      <div class="container">
+
+        <div class="section-header">
+          <h2>Find Me Online</h2>
+          <p class="section-subtitle">
+            Join the community and follow my latest updates.
+          </p>
+        </div>
+
+        <div class="social-grid">
+
+          <a
+            href="https://www.instagram.com/christellefabie"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-card"
+            aria-label="Instagram"
+          >
+            <i class="fa-brands fa-instagram social-icon"></i>
+            <span>Instagram</span>
+          </a>
+
+          <a
+            href="https://www.tiktok.com/@christellefabiejoseph"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-card"
+            aria-label="TikTok"
+          >
+            <i class="fa-brands fa-tiktok social-icon"></i>
+            <span>TikTok</span>
+          </a>
+
+          <a
+            href="#"
+            class="social-card"
+            aria-label="Facebook"
+          >
+            <i class="fa-brands fa-facebook social-icon"></i>
+            <span>Facebook</span>
+          </a>
+
+          <a
+            href="https://youtube.com/@christellefabiejoseph5484"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-card"
+            aria-label="YouTube"
+          >
+            <i class="fa-brands fa-youtube social-icon"></i>
+            <span>YouTube</span>
+          </a>
+
+          <a
+            href="#books"
+            class="social-card"
+            aria-label="Amazon"
+          >
+            <i class="fa-brands fa-amazon social-icon"></i>
+            <span>Amazon</span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section id="contact" class="section contact-section">
+      <div class="contact-overlay"></div>
+
+      <div class="container container-narrow contact-inner">
+        <h2>Contact &amp; Orders</h2>
+
+        <p>
+          For book orders, collaborations, interviews, invitations, or literary inquiries,
+          contact Christelle directly.
+        </p>
+
+        <a
+          href="https://wa.me/50937956024?text=Hello%20Christelle%2C%20I%20would%20like%20to%20contact%20you."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-gold-solid"
+        >
+          Contact on WhatsApp
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+
+      <div class="footer-icons">
+        <a
+          href="https://www.instagram.com/christellefabie"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram"
+        >
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="#" aria-label="Facebook">
+          <i class="fa-brands fa-facebook"></i>
+        </a>
+
+        <a
+          href="https://youtube.com/@christellefabiejoseph5484"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="YouTube"
+        >
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <p class="footer-copy">
+        © 2026 Christelle Fabie Joseph. All rights reserved.
+      </p>
+
+    </div>
+  </footer>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
